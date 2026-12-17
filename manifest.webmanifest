@@ -1,0 +1,29 @@
+{
+  "name": "Music Studio – Sổ tay giáo viên",
+  "short_name": "Music Studio",
+  "description": "Quản lý học trò, điểm danh, học bù, bài học, kỹ thuật và học phí cho giáo viên dạy nhạc.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F3F4F6",
+  "theme_color": "#1F3A5F",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
