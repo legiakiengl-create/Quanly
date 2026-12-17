@@ -477,6 +477,79 @@ input[type=range]{width:100%;accent-color:var(--acc)}
 .ph .sv{color:var(--pri)}
 .cd.td b{background:var(--btn)}
 .col2 .fls{align-self:flex-start}
+</style><style>
+/* v7 — tổng quan chi tiết, icon pastel */
+.tile{background:color-mix(in srgb,var(--c) 14%,var(--card));color:var(--c);border-radius:12px}
+.tile svg{width:22px;height:22px}
+.tab .ti svg{width:24px;height:24px}
+.tab.on .ti{background:light-dark(#FDECE7,#3A2621);color:#E8735A}
+.tab.on{color:#E8735A}
+.st>span{color:var(--ink);font-size:15px;font-weight:700;letter-spacing:-.1px}
+.st>span>svg{width:19px;height:19px}
+.st{margin:24px 4px 10px}
+.hero{position:relative;overflow:hidden;display:block;width:100%;text-align:left;margin-top:14px;padding:16px 18px 16px;border-radius:22px;color:#fff;background:linear-gradient(135deg,#1F3A5F 0%,#2C5282 60%,#3B6FA8 100%);box-shadow:0 10px 24px -12px rgba(31,58,95,.6)}
+.hero .hn svg{position:absolute;color:#fff;opacity:.09}
+.hero .hn svg:nth-child(1){width:120px;height:120px;right:-18px;top:-22px;transform:rotate(14deg)}
+.hero .hn svg:nth-child(2){width:54px;height:54px;right:92px;top:10px;transform:rotate(-12deg)}
+.hero .hn svg:nth-child(3){width:70px;height:70px;right:20px;bottom:-14px;transform:rotate(-8deg)}
+.hero .hl{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;background:rgba(255,255,255,.14);padding:5px 10px;border-radius:99px}
+.hero .hl svg{width:15px;height:15px}
+.hero .hr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:14px 0 14px;position:relative}
+.hero .hr>span+span{border-left:1px solid rgba(255,255,255,.16);padding-left:14px}
+.hero .hr b{display:block;font-size:26px;font-weight:750;letter-spacing:-.5px;line-height:1.1}
+.hero .hr small{font-size:12px;opacity:.75}
+.hero .hp{display:block;height:8px;border-radius:9px;background:rgba(255,255,255,.18);overflow:hidden}
+.hero .hp i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#F6C86B,#F2A65A)}
+.hero .hf{display:flex;justify-content:space-between;font-size:12.5px;margin-top:7px;opacity:.88}
+.qa4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px}
+.qa4 button{display:flex;flex-direction:column;align-items:center;gap:7px;padding:12px 2px 10px;background:var(--card);border:1px solid var(--line);border-radius:16px;font-size:12.5px;font-weight:600;color:var(--ink)}
+.qa4 .tile{width:44px;height:44px;border-radius:14px}
+.qa4 .tile svg{width:25px;height:25px}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.stat{position:relative;display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:13px 14px;background:var(--card);border:1px solid var(--line);border-radius:18px}
+.stat .tile{position:absolute;right:12px;top:12px}
+.stat b{margin-top:2px}
+.stat b{font-size:24px;font-weight:750;letter-spacing:-.4px;line-height:1.1}
+.stat span{font-size:14px;font-weight:600;margin-top:2px}
+.stat small{font-size:12px;color:var(--mut);margin-top:2px}
+.wk{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:8px}
+.wk button{display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 0 7px;border-radius:12px}
+.wk small{font-size:11px;color:var(--mut);font-weight:600}
+.wk b{font-size:17px;font-weight:700;width:32px;height:32px;display:grid;place-items:center;border-radius:50%}
+.wk .has b{background:light-dark(#EEF3F9,#1D2A3B)}
+.wk .td b{background:#E8735A;color:#fff}
+.wk span{display:flex;gap:3px;height:6px}
+.wk i{width:6px;height:6px;border-radius:50%}
+.bars{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 12px 10px}
+.bars>div{display:flex;flex-direction:column;align-items:center;gap:4px}
+.bars small{font-size:10.5px;color:var(--mut);height:14px;white-space:nowrap}
+.bars>div>span{display:flex;align-items:flex-end;height:90px;width:100%;justify-content:center}
+.bars i{display:block;width:62%;max-width:30px;border-radius:8px 8px 4px 4px;background:light-dark(#D6E3F2,#2B3E57)}
+.bars .cur i{background:linear-gradient(180deg,#3B6FA8,#1F3A5F)}
+.bars b{font-size:14px;font-weight:700}
+.bars em{font-style:normal;font-size:11.5px;color:var(--mut)}
+.bars .cur em{color:var(--ink);font-weight:700}
+.sgrid{display:grid;gap:10px}
+.sc{display:block;width:100%;text-align:left;padding:14px;background:var(--card);border:1px solid var(--line);border-radius:18px;position:relative;overflow:hidden}
+.sc::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--c)}
+.sct{display:flex;align-items:center;gap:11px}
+.sct .tx{flex:1;min-width:0;display:flex;flex-direction:column}
+.sct .tx b{font-size:16px}
+.sct .tx span{display:flex;align-items:center;gap:4px;font-size:12.5px;color:var(--mut)}
+.sct .tx span svg{width:14px;height:14px;color:var(--c)}
+.sc .ago{font-size:12px;color:var(--mut);background:light-dark(#F1F3F6,#1D2633);padding:3px 8px;border-radius:99px;white-space:nowrap}
+.scm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:12px;background:light-dark(#F7F8FA,#18202B);border-radius:12px;padding:8px 4px;text-align:center}
+.scm>span{font-size:11.5px;color:var(--mut);display:flex;flex-direction:column;align-items:center;gap:2px}
+.scm>span+span{border-left:1px solid var(--line)}
+.scm b{font-size:15px;color:var(--ink);font-weight:700;height:20px;display:flex;align-items:center}
+.scm .rt{gap:3px}
+.scm .rt i{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.scm .rt i.on{background:#D39526}
+.scp,.scf{display:flex;align-items:center;gap:7px;margin-top:9px;font-size:13.5px;min-width:0}
+.scp svg,.scf svg{width:16px;height:16px;flex:none}
+.scp svg{color:#2B8577}.scf svg{color:#E8735A}
+.scf{color:var(--mut)}
+.scp>span,.scf>span{min-width:0;flex:1}
 </style>
 <main id="main"><p class="empty" style="padding-top:40vh"><b>Music Studio</b>Đang mở sổ tay…</p></main>
 <nav class="tabs" id="tabs" aria-label="Điều hướng"></nav>
@@ -496,7 +569,7 @@ const PHF = {"house": "<path d=\"M224,120v96a8,8,0,0,1-8,8H160a8,8,0,0,1-8-8V164
 const ALIAS = {home:'house', people:'users', book:'books', cash:'coins', dl:'pdf'};
 const ic = (n, c = '') => `<svg ${c ? `class="${c}" ` : ''}viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">${PH[ALIAS[n] || n] || ''}</svg>`;
 const icf = (n, c = '') => `<svg ${c ? `class="${c}" ` : ''}viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">${PHF[ALIAS[n] || n] || PH[ALIAS[n] || n] || ''}</svg>`;
-const tile = (n, c, cls = '') => `<span class="tile ${cls}" style="--c:${c}">${icf(n)}</span>`;
+const tile = (n, c, cls = '') => `<span class="tile ${cls}" style="--c:${c}">${ic(n)}</span>`;
 const chev = () => ic('right', 'chev');
 const NOTE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 3v11.3A4 4 0 1 0 12 18V8h6.5V3z"/></svg>';
 const STAR = '★';
@@ -714,24 +787,59 @@ const welcome = () => `<div class="list" style="margin-top:14px;text-align:cente
 function viewHome() {
   const cur = ymOf(new Date()), t = todayStr();
   if (!list('groups').length) return `${head(hello(), wd(t) + ', ' + dmy(t), `<button class="ib" data-act="settings" aria-label="Cài đặt">${ic('gear')}</button>`)}${welcome()}`;
-  const studs = activeStudents(), ms = monthSessions(cur);
-  const T = total(ms), unpaid = groups().reduce((s, g) => s + (isPaid(g.id, cur) ? 0 : total(sessionsOf(g.id, cur))), 0);
-  const owed = groups().filter(g => g.active !== false && credits(g.id) > 0);
+  const studs = activeStudents(), ms = monthSessions(cur), hs = ms.filter(held);
+  const T = total(ms), paid = groups().reduce((n, g) => n + (isPaid(g.id, cur) ? total(sessionsOf(g.id, cur)) : 0), 0);
+  const hrs = Math.round(hs.reduce((n, s) => n + (s.minutes || 0), 0) / 6) / 10;
+  let attN = 0, attOk = 0, rSum = 0, rN = 0;
+  ms.forEach(s => { if ((s.kind||'regular') === 'cancel') return; studentsOf(s.groupId).forEach(x => { attN++; if (came(attOf(s, x.id))) attOk++; const r = ((s.notes||{})[x.id]||{}).rating; if (r) { rSum += r; rN++; } }); });
+  const attP = attN ? Math.round(attOk / attN * 100) : 0;
+  const owed = groups().filter(g => g.active !== false && credits(g.id) > 0), owedN = owed.reduce((n, g) => n + credits(g.id), 0);
+  const pcs = list('pieces').filter(p => S.students[p.studentId]), pLearn = pcs.filter(p => p.status !== 'done').length;
+  const pDone = pcs.filter(p => p.status === 'done' && (p.doneAt || p.updatedAt || '').startsWith(cur)).length;
   const today = ms.filter(s => s.date.startsWith(t));
   const memo = list('qnotes').filter(n => S.students[n.studentId] && (n.pinned || n.type === 'remind')).sort((a, b) => (b.date||'').localeCompare(a.date||'')).slice(0, 4);
   const imp = list('pieces').filter(p => S.students[p.studentId] && p.status !== 'done' && p.important).slice(0, 3);
+  // tuần này
+  const [ty, tm, td] = t.split('-').map(Number), base = new Date(ty, tm - 1, td); base.setDate(base.getDate() - (base.getDay() + 6) % 7);
+  const week = [...Array(7)].map((_, k) => { const d = new Date(base); d.setDate(base.getDate() + k); const key = d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); return {key, d:d.getDate(), ss:list('sessions').filter(x => (x.date||'').startsWith(key))}; });
+  // 6 tháng
+  const mon = [...Array(6)].map((_, k) => { const d = new Date(ty, tm - 1 - (5 - k), 1); const key = d.getFullYear() + '-' + pad(d.getMonth() + 1); const a = monthSessions(key); return {key, m:d.getMonth() + 1, n:a.filter(held).length, f:total(a)}; });
+  const mx = Math.max(1, ...mon.map(x => x.n));
   const sorted = studs.map(s => ({s, last:lastSession(s.id)})).sort((a, b) => ((b.last||{}).date||'').localeCompare((a.last||{}).date||''));
-  const todo = owed.map(g => `<button class="it" data-act="newMakeup" data-g="${esc(g.id)}">${tile('redo', '#3B82C4')}<span class="tx"><b>Xếp học bù · ${esc(g.name)}</b><span>Còn ${credits(g.id)} buổi</span></span>${chev()}</button>`)
+  const todo = owed.map(g => `<button class="it" data-act="newMakeup" data-g="${esc(g.id)}">${tile('redo', '#7A5C99')}<span class="tx"><b>Xếp học bù · ${esc(g.name)}</b><span>Còn ${credits(g.id)} buổi chưa bù</span></span>${chev()}</button>`)
     .concat(memo.map(n => { const s = S.students[n.studentId], t2 = QN[n.type] || QN.idea; return `<button class="it" data-act="editQNote" data-id="${esc(n.id)}">${tile(t2[1], t2[2])}<span class="tx"><b class="ln1">${esc(n.text)}</b><span>${esc(s.name)} · ${esc(t2[0])}</span></span>${chev()}</button>`; }));
+  const stat = (icon, c, v, l, sub, act) => `<button class="stat" ${act}>${tile(icon, c)}<b>${v}</b><span>${l}</span><small>${sub}</small></button>`;
   return `${head(hello(), wd(t) + ', ' + dmy(t), `<button class="ib" data-act="settings" aria-label="Cài đặt">${ic('gear')}</button>`)}
   ${!list('groups').length ? welcome() : needBackup() ? `<button class="banner2" data-act="backup" style="--c:#D39526">${tile('pdf', '#D39526')}<span class="tx"><b>Nên sao lưu dữ liệu</b><span>${S.settings.lastBackup ? 'Lần cuối ' + dmy(S.settings.lastBackup) : 'Chưa sao lưu lần nào'} · dữ liệu chỉ nằm trên máy này</span></span>${chev()}</button>` : ''}
-  <button class="cta" data-act="newSession">${icf('plus')}Ghi buổi học</button>
-  <button class="sumrow" data-act="tab" data-v="fees"><span><b>${ms.filter(held).length}</b><small>buổi tháng này</small></span><span><b>${cvnd(T)}</b><small>học phí</small></span><span><b class="${unpaid ? 'due' : ''}">${cvnd(unpaid)}</b><small>chưa thu</small></span></button>
-  ${today.length ? `${st('Hôm nay', 'calendar', 'var(--mut)')}<div class="list">${today.map(s => sessRow(s)).join('')}</div>` : ''}
-  ${todo.length ? `${st('Cần làm', 'listc', 'var(--mut)')}<div class="list">${todo.join('')}</div>` : ''}
-  ${imp.length ? `${st('Bài quan trọng', 'star', 'var(--mut)')}<div class="list">${imp.map(p => { const s = S.students[p.studentId], pts = lines(p.points); return `<button class="it" data-act="editPiece" data-id="${esc(p.id)}">${tile(CATI[p.category] || 'note', STC[p.status] || STC.learning)}<span class="tx"><b>${esc(p.title)}</b><span>${esc(s.name)}${pts[0] ? ' · ' + esc(pts[0]) : ''}</span></span>${chev()}</button>`; }).join('')}</div>` : ''}
-  ${st('Học trò', 'student', 'var(--mut)', '<button data-act="tab" data-v="students">Tất cả</button>')}
-  <div class="list">${sorted.length ? sorted.slice(0, 6).map(({s, last}) => { const n = last && last.notes ? last.notes[s.id] || {} : {}; const f = lines(n.focus)[0] || lines(n.homework)[0]; return `<button class="it" data-act="openStudent" data-id="${esc(s.id)}">${avb(s)}<span class="tx"><b>${esc(s.name)}</b><span class="ln1">${f ? esc(f) : last ? 'Học gần nhất ' + dm(last.date) : 'Chưa có buổi học'}</span></span><span class="val"><span class="mut">${last ? daysAgo(last.date) : ''}</span></span>${chev()}</button>`; }).join('') : empty('Chưa có học trò', 'Vào tab Học trò để thêm.')}</div>`;
+  <button class="hero" data-act="tab" data-v="fees"><span class="hn">${ic('music')}${ic('note')}${ic('keys')}</span>
+    <span class="hl">${icf('caldots')}${mLabel(cur)}</span>
+    <span class="hr"><span><b>${hs.length}</b><small>buổi đã dạy</small></span><span><b>${String(hrs).replace('.', ',')}</b><small>giờ dạy</small></span><span><b>${cvnd(T)}</b><small>học phí</small></span></span>
+    <span class="hp"><i style="width:${T ? Math.round(paid / T * 100) : 0}%"></i></span>
+    <span class="hf"><span>Đã thu ${cvnd(paid)}</span><span>${T - paid > 0 ? 'Còn ' + cvnd(T - paid) + ' chưa thu' : T ? 'Đã thu đủ 🎉' : 'Chưa có học phí'}</span></span></button>
+  <div class="qa4">${[['newSession','calplus','#E8735A','Ghi buổi'],['newQNote','notepen','#7A5C99','Ghi chú'],['newStudent','student','#2B8577','Học trò mới'],['tab','doc','#D39526','Báo cáo','fees']].map(([a, i, c, l, v]) => `<button data-act="${a}"${v ? ` data-v="${v}"` : ''}>${tile(i, c)}<span>${l}</span></button>`).join('')}</div>
+  ${st('Chỉ số tháng', 'target', '#E8735A')}
+  <div class="stats">
+    ${stat('users', '#3B82C4', studs.length, 'Học trò', groups().filter(g => g.active !== false).length + ' lớp đang học', 'data-act="tab" data-v="students"')}
+    ${stat('usercheck', '#2B8577', attN ? attP + '%' : '—', 'Chuyên cần', attN ? (attN - attOk) + ' lượt vắng' : 'Chưa điểm danh', 'data-act="tab" data-v="cal"')}
+    ${stat('redo', '#7A5C99', owedN, 'Học bù', owedN ? 'buổi cần xếp' : 'Không nợ buổi nào', owed.length ? `data-act="newMakeup" data-g="${esc(owed[0].id)}"` : 'data-act="tab" data-v="cal"')}
+    ${stat('star', '#D39526', rN ? (Math.round(rSum / rN * 10) / 10).toString().replace('.', ',') : '—', 'Đánh giá TB', pLearn + ' bài đang tập' + (pDone ? ' · ' + pDone + ' xong' : ''), 'data-act="tab" data-v="students"')}
+  </div>
+  ${st('Tuần này', 'calendar', '#3B82C4', '<button data-act="tab" data-v="cal">Lịch tháng</button>')}
+  <div class="wk">${week.map(w => `<button class="${w.key === t ? 'td' : ''}${w.ss.length ? ' has' : ''}" data-act="goDay" data-v="${w.key}"><small>${wdS(w.key)}</small><b>${w.d}</b><span>${w.ss.length ? w.ss.slice(0, 3).map(x => `<i style="background:${sessStatus(x).c}"></i>`).join('') : ''}</span></button>`).join('')}</div>
+  ${today.length ? `${st('Hôm nay', 'clock', '#E8735A')}<div class="list">${today.map(s => sessRow(s)).join('')}</div>` : ''}
+  ${todo.length ? `${st('Cần làm', 'listc', '#C2477A')}<div class="list">${todo.join('')}</div>` : ''}
+  ${st('6 tháng gần đây', 'stack', '#2B8577')}
+  <div class="bars">${mon.map(x => `<div class="${x.key === cur ? 'cur' : ''}"><small>${x.f ? cvnd(x.f) : ''}</small><span><i style="height:${Math.max(x.n ? 8 : 2, Math.round(x.n / mx * 100))}%"></i></span><b>${x.n}</b><em>T${x.m}</em></div>`).join('')}</div>
+  ${st('Học trò', 'student', '#2B8577', '<button data-act="tab" data-v="students">Tất cả</button>')}
+  ${sorted.length ? `<div class="sgrid">${sorted.slice(0, 6).map(({s, last}) => {
+    const sm = sessionsOf(s.groupId, cur).filter(x => (x.kind||'regular') !== 'cancel'), cm = sm.filter(x => came(attOf(x, s.id))).length;
+    const rs = sm.map(x => ((x.notes||{})[s.id]||{}).rating).filter(Boolean), ra = rs.length ? Math.round(rs.reduce((a, b) => a + b, 0) / rs.length) : 0;
+    const pl = piecesOf(s.id).filter(p => p.status !== 'done'), n = last && last.notes ? last.notes[s.id] || {} : {}, f = lines(n.focus)[0] || lines(n.homework)[0];
+    return `<button class="sc" data-act="openStudent" data-id="${esc(s.id)}" style="--c:${sColor(s)}"><span class="sct">${avb(s)}<span class="tx"><b>${esc(s.name)}</b><span>${ic(instIcon(s.instrument || (S.groups[s.groupId]||{}).instrument))}${esc(s.instrument || (S.groups[s.groupId]||{}).instrument || '')}</span></span><span class="ago">${last ? daysAgo(last.date) : 'mới'}</span></span>
+    <span class="scm"><span><b>${cm}/${sm.length}</b>buổi</span><span><b>${pl.length}</b>bài đang tập</span><span><b class="rt">${[1,2,3,4,5].map(r => `<i class="${r <= ra ? 'on' : ''}"></i>`).join('')}</b>đánh giá</span></span>
+    ${pl[0] ? `<span class="scp">${ic('note')}<span class="ln1">${esc(pl[0].title)}</span></span>` : ''}
+    ${f ? `<span class="scf">${ic('target')}<span class="ln1">${esc(f)}</span></span>` : ''}</button>`; }).join('')}</div>` : `<div class="list">${empty('Chưa có học trò', 'Bấm “Học trò mới” để bắt đầu.')}</div>`}
+  ${imp.length ? `${st('Bài quan trọng', 'star', '#D39526')}<div class="list">${imp.map(p => { const s = S.students[p.studentId], pts = lines(p.points); return `<button class="it" data-act="editPiece" data-id="${esc(p.id)}">${tile(CATI[p.category] || 'note', STC[p.status] || STC.learning)}<span class="tx"><b>${esc(p.title)}</b><span class="ln1">${esc(s.name)}${pts[0] ? ' · ' + esc(pts[0]) : ''}</span></span>${chev()}</button>`; }).join('')}</div>` : ''}`;
 }
 
 /* ---------- Lịch học ---------- */
@@ -1006,7 +1114,7 @@ function fitPreview() {
 }
 
 /* ---------- Vẽ ---------- */
-const TABS = [['home','Hôm nay','home'],['students','Học trò','student'],['cal','Tháng','caldots'],['library','Kỹ thuật','books']];
+const TABS = [['home','Tổng quan','home'],['students','Học trò','student'],['cal','Tháng','caldots'],['library','Kỹ thuật','books']];
 let raf = 0, pendingFocus = false;
 function render() { if (raf) return; raf = requestAnimationFrame(() => { raf = 0; draw(); }); }
 function draw() {
@@ -1022,7 +1130,7 @@ function draw() {
   else if (V.group) h = viewGroup(V.group);
   else h = ({home:viewHome, cal:viewCal, students:viewStudents, library:viewLibrary, fees:viewFees}[V.tab] || viewHome)();
   main.innerHTML = h;
-  $('#tabs').innerHTML = TABS.map(([k, l, i]) => `<button class="tab ${V.tab === k ? 'on' : ''}" data-act="tab" data-v="${k}" ${V.tab === k ? 'aria-current="page"' : ''}><span class="ti">${ic(i)}</span>${l}</button>`).join('');
+  $('#tabs').innerHTML = TABS.map(([k, l, i]) => `<button class="tab ${V.tab === k ? 'on' : ''}" data-act="tab" data-v="${k}" ${V.tab === k ? 'aria-current="page"' : ''}><span class="ti">${V.tab === k ? icf(i) : ic(i)}</span>${l}</button>`).join('');
   if (V.preview || V.lsheet) requestAnimationFrame(fitPreview);
 }
 document.addEventListener('focusout', () => { if (pendingFocus) { pendingFocus = false; setTimeout(render, 30); } });
@@ -1274,6 +1382,7 @@ function ensureReport(gid, k) {
 const A = {
   tab: d => { let v = d.v; if (v === 'fees') { calSeg = 'fees'; v = 'cal'; } stack = []; V = {tab:v}; q = ''; window.scrollTo(0, 0); render(); },
   calSeg: d => { calSeg = d.v; render(); },
+  goDay: d => { stack = []; V = {tab:'cal'}; calSeg = 'sessions'; calDay = d.v; month = d.v.slice(0, 7); window.scrollTo(0, 0); render(); },
   sug: d => { M.sug = M.sug || {}; M.sug[d.v] = !M.sug[d.v]; renderSheet(); },
   tmore: () => { M.tmore = !M.tmore; renderSheet(); },
   back,
