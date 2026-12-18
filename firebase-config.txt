@@ -1,0 +1,1 @@
+Xoá hết các dòng này rồi dán đoạn cấu hình firebaseConfig vào đây (xem file Huong-dan-dong-bo).\n
