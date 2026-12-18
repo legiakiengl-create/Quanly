@@ -1,1 +1,9 @@
-Xoá hết các dòng này rồi dán đoạn cấu hình firebaseConfig vào đây (xem file Huong-dan-dong-bo).\n
+const firebaseConfig = {
+  apiKey: "AIzaSyCR9XyDhh5CkT3Wb-RI2L-NyuFHkxduB9w",
+  authDomain: "music-studio-home.firebaseapp.com",
+  projectId: "music-studio-home",
+  storageBucket: "music-studio-home.firebasestorage.app",
+  messagingSenderId: "23017134528",
+  appId: "1:23017134528:web:8bbd1dbf9e0ae70d7ed025",
+  measurementId: "G-EFV29LBJBF"
+};
