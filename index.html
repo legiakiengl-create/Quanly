@@ -550,6 +550,55 @@ input[type=range]{width:100%;accent-color:var(--acc)}
 .scp svg{color:#2B8577}.scf svg{color:#E8735A}
 .scf{color:var(--mut)}
 .scp>span,.scf>span{min-width:0;flex:1}
+</style><style>
+/* v8 — avatar, thang sao, tổng quan */
+.av.pic{background:none!important;padding:0;overflow:hidden}
+.av.pic svg{width:100%;height:100%;display:block}
+.avpick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.avpick button{display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 2px 8px;border-radius:16px;background:var(--card);border:1.5px solid var(--line)}
+.avpick .av{width:52px;height:52px;font-size:20px}
+.avpick small{font-size:11.5px;color:var(--mut);font-weight:600;text-align:center;line-height:1.2}
+.avpick .on{border-color:#E8735A;background:light-dark(#FFF4F0,#2E211D)}
+.avpick .on small{color:#E8735A}
+.rate2{padding:12px 14px 14px;border-top:1px solid var(--line)}
+.rate2 .r2h{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.rate2 .r2h span{font-size:15px}
+.rate2 .r2h em{font-style:normal;font-size:13.5px;font-weight:700;color:var(--rc);background:color-mix(in srgb,var(--rc) 13%,transparent);padding:4px 10px;border-radius:99px}
+.rate2 .r2s{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+.rate2 .r2s button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 0 6px;border-radius:12px;color:light-dark(#E3E6EB,#2E3846);transition:transform .15s}
+.rate2 .r2s button svg{width:34px;height:34px}
+.rate2 .r2s button small{font-size:10.5px;color:var(--mut);font-weight:600;line-height:1.15;text-align:center}
+.rate2 .r2s button.on{color:#F5B301}
+.rate2 .r2s button.on svg{filter:drop-shadow(0 2px 3px rgba(229,160,0,.35))}
+.rate2 .r2s button:active{transform:scale(.9)}
+.ls-rate{color:#F5B301}
+.stat .o5{font-style:normal;font-size:14px;color:var(--mut);font-weight:600}
+.hsub{margin:-4px 2px 0;font-size:14px;color:var(--mut)}
+.hero{background:linear-gradient(140deg,#1F3A5F 0%,#2D5A8E 55%,#4A86C5 100%);padding-bottom:30px}
+.hero .hk{position:absolute;left:0;right:0;bottom:0;height:14px;display:flex;opacity:.16}
+.hero .hk i{flex:1;border-right:1px solid #1F3A5F;background:#fff;position:relative}
+.hero .hk i.b::after{content:"";position:absolute;right:-30%;top:0;width:60%;height:60%;background:#1F3A5F;z-index:1;border-radius:0 0 2px 2px}
+.hero .hf{position:relative}
+.qa4 button{border:none;background:color-mix(in srgb,var(--qc) 10%,var(--card));box-shadow:none}
+.qa4 .tile{background:var(--card);box-shadow:0 2px 6px -2px color-mix(in srgb,var(--qc) 45%,transparent)}
+.stat,.wk,.bars,.sc,.list,.fm{border-color:transparent!important;box-shadow:0 1px 2px rgba(16,24,40,.04),0 6px 16px -8px rgba(16,24,40,.12)}
+.stat{background:linear-gradient(160deg,color-mix(in srgb,var(--c) 9%,var(--card)) 0%,var(--card) 60%)}
+.ring{position:absolute;right:10px;top:10px;width:44px;height:44px;border-radius:50%;background:conic-gradient(var(--c) calc(var(--p)*1%),color-mix(in srgb,var(--c) 16%,var(--card)) 0);display:grid;place-items:center}
+.ring>span{width:34px;height:34px;border-radius:50%;background:var(--card);display:grid;place-items:center;color:var(--c)}
+.ring svg{width:19px;height:19px}
+.sti2{width:28px;height:28px;border-radius:9px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 14%,var(--card));color:var(--c)}
+.st>span>.sti2 svg{width:17px;height:17px}
+.bars .cur i{background:linear-gradient(180deg,#F2A65A,#E8735A)}
+.bars i{background:light-dark(#DCE6F2,#2B3E57)}
+.sc{background:linear-gradient(180deg,color-mix(in srgb,var(--c) 9%,var(--card)) 0,var(--card) 74px)}
+.sc::before{display:none}
+.sc .av{width:46px;height:46px}
+.scm .rt{gap:1px}
+.scm .rt i{width:13px;height:13px;background:none;color:light-dark(#E3E6EB,#2E3846);display:flex}
+.scm .rt i svg{width:13px;height:13px}
+.scm .rt i.on{background:none;color:#F5B301}
+.wk .td b{background:linear-gradient(135deg,#F2A65A,#E8735A);box-shadow:0 4px 10px -4px rgba(232,115,90,.7)}
+.prof .av.pic,.prof .avw .av{width:64px;height:64px}
 </style>
 <main id="main"><p class="empty" style="padding-top:40vh"><b>Music Studio</b>Đang mở sổ tay…</p></main>
 <nav class="tabs" id="tabs" aria-label="Điều hướng"></nav>
@@ -571,6 +620,26 @@ const ic = (n, c = '') => `<svg ${c ? `class="${c}" ` : ''}viewBox="0 0 256 256"
 const icf = (n, c = '') => `<svg ${c ? `class="${c}" ` : ''}viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">${PHF[ALIAS[n] || n] || PH[ALIAS[n] || n] || ''}</svg>`;
 const tile = (n, c, cls = '') => `<span class="tile ${cls}" style="--c:${c}">${ic(n)}</span>`;
 const chev = () => ic('right', 'chev');
+/* Avatar học trò — vẽ tay SVG 64x64 */
+const AVA_SKIN = '#FFD8BC', AVA_HAIR = '#3A2A24', AVA_INK = '#2A2A2A';
+const avaFace = (extra = '') => `<rect x="28" y="40" width="8" height="8" rx="3" fill="#F4C3A1"/><circle cx="19.5" cy="33" r="3.2" fill="${AVA_SKIN}"/><circle cx="44.5" cy="33" r="3.2" fill="${AVA_SKIN}"/><circle cx="32" cy="31" r="13" fill="${AVA_SKIN}"/>`;
+const avaEyes = (glasses) => `<circle cx="27" cy="32" r="1.7" fill="${AVA_INK}"/><circle cx="37" cy="32" r="1.7" fill="${AVA_INK}"/><circle cx="23.6" cy="36.4" r="2.3" fill="#F59A93" opacity=".55"/><circle cx="40.4" cy="36.4" r="2.3" fill="#F59A93" opacity=".55"/><path d="M28.6 37.4q3.4 3 6.8 0" fill="none" stroke="${AVA_INK}" stroke-width="1.6" stroke-linecap="round"/>${glasses ? `<g fill="none" stroke="${AVA_INK}" stroke-width="1.3"><circle cx="27" cy="32" r="4"/><circle cx="37" cy="32" r="4"/><path d="M31 32h2"/></g>` : ''}`;
+const avaBody = c => `<path d="M11 64c0-11 9-17 21-17s21 6 21 17z" fill="${c}"/><path d="M27 47.6l5 5 5-5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>`;
+const AVA = {
+  boy: ['Bé trai', c => `${avaBody(c)}${avaFace()}<path d="M18.6 30c-.8-10 5.6-15.6 13.4-15.6S46.2 20 45.4 30c-2.2-4.6-6.4-6.8-11-6.6-1.6 1.6-4.4 2.6-7.2 2.4 1-1 1.4-1.8 1.4-2.4-4.2.4-7.6 2.6-10 6.6z" fill="${AVA_HAIR}"/>${avaEyes()}`],
+  boy2: ['Bé trai xoăn', c => `${avaBody(c)}${avaFace()}<g fill="#5A3A28"><circle cx="21" cy="25" r="5"/><circle cx="26" cy="19.5" r="5.4"/><circle cx="32.5" cy="17.6" r="5.6"/><circle cx="39" cy="19.5" r="5.4"/><circle cx="43.4" cy="25" r="5"/><circle cx="29" cy="23" r="4"/><circle cx="36" cy="23" r="4"/></g>${avaEyes()}`],
+  girl: ['Bé gái', c => `<rect x="16.5" y="17" width="31" height="28" rx="14" fill="${AVA_HAIR}"/>${avaBody(c)}${avaFace()}<path d="M19 30c.6-9 6-14.6 13-14.6S44.4 21 45 30c-4.6-3.6-9.6-5.4-15.6-5.4-4 0-7.6 1.8-10.4 5.4z" fill="${AVA_HAIR}"/><g fill="#F0607E"><path d="M41 16.5l-6-3.4v6.8z"/><path d="M41 16.5l6-3.4v6.8z"/><circle cx="41" cy="16.5" r="2"/></g>${avaEyes()}`],
+  girl2: ['Bé gái tóc bím', c => `<g fill="${AVA_HAIR}"><ellipse cx="14.5" cy="38" rx="4.6" ry="7"/><ellipse cx="49.5" cy="38" rx="4.6" ry="7"/></g><g fill="#F6B73C"><circle cx="16.6" cy="30.6" r="2.4"/><circle cx="47.4" cy="30.6" r="2.4"/></g>${avaBody(c)}${avaFace()}<path d="M18.8 31c-.4-10 5.8-15.8 13.2-15.8S45.6 21 45.2 31c-1.6-3.6-4-5.8-7-6.8-3 2-8 2.4-12.4 1.4-3 1.2-5.4 2.8-7 5.4z" fill="${AVA_HAIR}"/><path d="M32 15.4v9" stroke="#5A4038" stroke-width="1" opacity=".6"/>${avaEyes()}`],
+  man: ['Nam', c => `${avaBody(c)}${avaFace()}<path d="M18.8 29.4c-1-9.6 5.2-15.4 13.4-15.4 8.6 0 14 5.4 13 15.4-1-3-2.4-5-4.6-6.2-5.4 1.2-12.6 1-17.4-1.2-2.4 1.6-3.8 4-4.4 7.4z" fill="#2B2B33"/>${avaEyes(true)}`],
+  woman: ['Nữ', c => `<path d="M15.6 34c-1-12 6.4-19.6 16.4-19.6S49.4 22 48.4 34l-.8 18c-3 2-6 2.4-9 1.4V40H26.4v13.4c-3 1-6 .6-9-1.4z" fill="#4A2E26"/>${avaBody(c)}${avaFace()}<path d="M19 31c1.6-9.6 7-14.4 14-14.4 6.4 0 11.6 4.4 12 14-5-1.4-10.6-4.4-14-9.4-2.6 4.4-6.6 7.8-12 9.8z" fill="#4A2E26"/>${avaEyes()}`],
+};
+const tint = (h, a) => { const n = parseInt(h.slice(1), 16), f = x => Math.round(x * a + 255 * (1 - a)); return `rgb(${f(n >> 16)},${f(n >> 8 & 255)},${f(n & 255)})`; };
+const avaSvg = (k, c) => AVA[k] ? `<svg viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="avc"><circle cx="32" cy="32" r="32"/></clipPath></defs><circle cx="32" cy="32" r="32" fill="${tint(c, .22)}"/><g clip-path="url(#avc)">${AVA[k][1](c)}</g></svg>` : '';
+
+const RSTAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.75 5.6 6.15.9-4.45 4.35 1.05 6.12L12 16.87l-5.5 2.9 1.05-6.12L3.1 9.3l6.15-.9z" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>';
+const RL = ['', 'Cần cố gắng', 'Tạm được', 'Khá', 'Tốt', 'Xuất sắc'];
+const RC = ['', '#D14B3A', '#E8735A', '#D39526', '#2B8577', '#E6A100'];
+const RE = ['', '💪', '🙂', '😊', '👍', '🌟'];
 const NOTE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 3v11.3A4 4 0 1 0 12 18V8h6.5V3z"/></svg>';
 const STAR = '★';
 const STAFF = `<svg class="staff" viewBox="0 0 220 44" preserveAspectRatio="none" fill="currentColor" stroke="currentColor" aria-hidden="true">${[0,1,2,3,4].map(i => `<line x1="0" x2="220" y1="${2+i*10}" y2="${2+i*10}" stroke-width="1"/>`).join('')}<ellipse cx="120" cy="32" rx="6" ry="4.5" transform="rotate(-20 120 32)" stroke="none"/><rect x="125" y="6" width="1.8" height="26" stroke="none"/><ellipse cx="150" cy="22" rx="6" ry="4.5" transform="rotate(-20 150 22)" stroke="none"/><rect x="155" y="-2" width="1.8" height="24" stroke="none"/><path d="M125 6 157 -2v5l-32 8z" stroke="none"/></svg>`;
@@ -766,9 +835,9 @@ const head = (t, k, right = '') => `<header class="hd"><div>${k ? `<p class="kic
 const backBar = (label, right = '') => `<div class="bk"><button data-act="back">${ic('left')}${esc(label)}</button>${right}</div>`;
 const empty = (t, m) => `<div class="empty"><b>${esc(t)}</b>${esc(m)}</div>`;
 const av = (txt, color) => `<span class="av" style="background:${color}">${esc(txt)}</span>`;
-const avb = (s, big) => { const g = S.groups[s.groupId] || {}, c = sColor(s); return `<span class="avw${big ? ' big' : ''}">${av(initial(s.name), c)}<span class="bd" style="--c:${c}">${icf(instIcon(s.instrument || g.instrument))}</span></span>`; };
+const avb = (s, big) => { const g = S.groups[s.groupId] || {}, c = sColor(s); return `<span class="avw${big ? ' big' : ''}">${s.ava && AVA[s.ava] ? `<span class="av pic">${avaSvg(s.ava, c)}</span>` : av(initial(s.name), c)}<span class="bd" style="--c:${c}">${icf(instIcon(s.instrument || g.instrument))}</span></span>`; };
 const kpi = items => `<div class="kpi">${items.map(([v, l, c]) => `<div><b${c ? ` style="color:${c}"` : ''}>${esc(v)}</b><span>${esc(l)}</span></div>`).join('')}</div>`;
-const st = (label, icon, color, right = '') => `<div class="st"><span style="--c:${color}">${ic(icon)}${esc(label)}</span>${right}</div>`;
+const st = (label, icon, color, right = '') => `<div class="st"><span style="--c:${color}">${color.startsWith('#') ? `<em class="sti2">${ic(icon)}</em>` : ic(icon)}${esc(label)}</span>${right}</div>`;
 const pillS = (t, c, i) => `<span class="pill2" style="--c:${c}">${i ? icf(i) : ''}${esc(t)}</span>`;
 const paidTxt = (gid, k, T) => T ? (isPaid(gid, k) ? '<span class="ok">Đã thu</span>' : '<span class="due">Chưa thu</span>') : '';
 const libChips = target => { const t = techs().sort((a, b) => (b.pinned ? 1 : 0) - (a.pinned ? 1 : 0)); return t.length ? `<div class="libh">${ic('books')}Chèn từ thư viện kỹ thuật</div><div class="lib">${t.map(x => `<button class="chip lchip" style="--c:${tg(x.group)[1]}" data-act="ins" data-t="${esc(target)}" data-v="${esc(x.title)}">${icf(tg(x.group)[0])}${esc(x.title)}</button>`).join('')}</div>` : ''; };
@@ -808,21 +877,23 @@ function viewHome() {
   const sorted = studs.map(s => ({s, last:lastSession(s.id)})).sort((a, b) => ((b.last||{}).date||'').localeCompare((a.last||{}).date||''));
   const todo = owed.map(g => `<button class="it" data-act="newMakeup" data-g="${esc(g.id)}">${tile('redo', '#7A5C99')}<span class="tx"><b>Xếp học bù · ${esc(g.name)}</b><span>Còn ${credits(g.id)} buổi chưa bù</span></span>${chev()}</button>`)
     .concat(memo.map(n => { const s = S.students[n.studentId], t2 = QN[n.type] || QN.idea; return `<button class="it" data-act="editQNote" data-id="${esc(n.id)}">${tile(t2[1], t2[2])}<span class="tx"><b class="ln1">${esc(n.text)}</b><span>${esc(s.name)} · ${esc(t2[0])}</span></span>${chev()}</button>`; }));
-  const stat = (icon, c, v, l, sub, act) => `<button class="stat" ${act}>${tile(icon, c)}<b>${v}</b><span>${l}</span><small>${sub}</small></button>`;
+  const stat = (icon, c, v, l, sub, act, ring) => `<button class="stat" style="--c:${c}" ${act}>${ring != null ? `<span class="ring" style="--p:${ring}"><span>${ic(icon)}</span></span>` : tile(icon, c)}<b>${v}</b><span>${l}</span><small>${sub}</small></button>`;
+  const hh = new Date().getHours(), part = hh < 11 ? 'Buổi sáng vui vẻ ☀️' : hh < 14 ? 'Buổi trưa an lành 🌤️' : hh < 18 ? 'Buổi chiều nhiều cảm hứng 🎶' : 'Buổi tối thư thả 🌙';
   return `${head(hello(), wd(t) + ', ' + dmy(t), `<button class="ib" data-act="settings" aria-label="Cài đặt">${ic('gear')}</button>`)}
+  <p class="hsub">${part} · ${today.length ? 'Hôm nay có ' + today.length + ' buổi học' : 'Hôm nay chưa có buổi học'}</p>
   ${!list('groups').length ? welcome() : needBackup() ? `<button class="banner2" data-act="backup" style="--c:#D39526">${tile('pdf', '#D39526')}<span class="tx"><b>Nên sao lưu dữ liệu</b><span>${S.settings.lastBackup ? 'Lần cuối ' + dmy(S.settings.lastBackup) : 'Chưa sao lưu lần nào'} · dữ liệu chỉ nằm trên máy này</span></span>${chev()}</button>` : ''}
   <button class="hero" data-act="tab" data-v="fees"><span class="hn">${ic('music')}${ic('note')}${ic('keys')}</span>
     <span class="hl">${icf('caldots')}${mLabel(cur)}</span>
     <span class="hr"><span><b>${hs.length}</b><small>buổi đã dạy</small></span><span><b>${String(hrs).replace('.', ',')}</b><small>giờ dạy</small></span><span><b>${cvnd(T)}</b><small>học phí</small></span></span>
     <span class="hp"><i style="width:${T ? Math.round(paid / T * 100) : 0}%"></i></span>
-    <span class="hf"><span>Đã thu ${cvnd(paid)}</span><span>${T - paid > 0 ? 'Còn ' + cvnd(T - paid) + ' chưa thu' : T ? 'Đã thu đủ 🎉' : 'Chưa có học phí'}</span></span></button>
-  <div class="qa4">${[['newSession','calplus','#E8735A','Ghi buổi'],['newQNote','notepen','#7A5C99','Ghi chú'],['newStudent','student','#2B8577','Học trò mới'],['tab','doc','#D39526','Báo cáo','fees']].map(([a, i, c, l, v]) => `<button data-act="${a}"${v ? ` data-v="${v}"` : ''}>${tile(i, c)}<span>${l}</span></button>`).join('')}</div>
+    <span class="hk">${[...Array(14)].map((_, k) => `<i${[0,1,3,4,5].includes(k % 7) ? ' class="b"' : ''}></i>`).join('')}</span><span class="hf"><span>Đã thu ${cvnd(paid)}</span><span>${T - paid > 0 ? 'Còn ' + cvnd(T - paid) + ' chưa thu' : T ? 'Đã thu đủ 🎉' : 'Chưa có học phí'}</span></span></button>
+  <div class="qa4">${[['newSession','calplus','#E8735A','Ghi buổi'],['newQNote','notepen','#7A5C99','Ghi chú'],['newStudent','student','#2B8577','Học trò mới'],['tab','doc','#D39526','Báo cáo','fees']].map(([a, i, c, l, v]) => `<button style="--qc:${c}" data-act="${a}"${v ? ` data-v="${v}"` : ''}>${tile(i, c)}<span>${l}</span></button>`).join('')}</div>
   ${st('Chỉ số tháng', 'target', '#E8735A')}
   <div class="stats">
     ${stat('users', '#3B82C4', studs.length, 'Học trò', groups().filter(g => g.active !== false).length + ' lớp đang học', 'data-act="tab" data-v="students"')}
-    ${stat('usercheck', '#2B8577', attN ? attP + '%' : '—', 'Chuyên cần', attN ? (attN - attOk) + ' lượt vắng' : 'Chưa điểm danh', 'data-act="tab" data-v="cal"')}
+    ${stat('usercheck', '#2B8577', attN ? attP + '%' : '—', 'Chuyên cần', attN ? (attN - attOk) + ' lượt vắng' : 'Chưa điểm danh', 'data-act="tab" data-v="cal"', attN ? attP : 0)}
     ${stat('redo', '#7A5C99', owedN, 'Học bù', owedN ? 'buổi cần xếp' : 'Không nợ buổi nào', owed.length ? `data-act="newMakeup" data-g="${esc(owed[0].id)}"` : 'data-act="tab" data-v="cal"')}
-    ${stat('star', '#D39526', rN ? (Math.round(rSum / rN * 10) / 10).toString().replace('.', ',') : '—', 'Đánh giá TB', pLearn + ' bài đang tập' + (pDone ? ' · ' + pDone + ' xong' : ''), 'data-act="tab" data-v="students"')}
+    ${stat('star', '#D39526', rN ? (Math.round(rSum / rN * 10) / 10).toString().replace('.', ',') + '<i class=o5>/5</i>' : '—', rN ? RL[Math.round(rSum / rN)] : 'Đánh giá TB', (rN ? 'Đánh giá TB · ' : '') + pLearn + ' bài đang tập' + (pDone ? ' · ' + pDone + ' xong' : ''), 'data-act="tab" data-v="students"')}
   </div>
   ${st('Tuần này', 'calendar', '#3B82C4', '<button data-act="tab" data-v="cal">Lịch tháng</button>')}
   <div class="wk">${week.map(w => `<button class="${w.key === t ? 'td' : ''}${w.ss.length ? ' has' : ''}" data-act="goDay" data-v="${w.key}"><small>${wdS(w.key)}</small><b>${w.d}</b><span>${w.ss.length ? w.ss.slice(0, 3).map(x => `<i style="background:${sessStatus(x).c}"></i>`).join('') : ''}</span></button>`).join('')}</div>
@@ -836,7 +907,7 @@ function viewHome() {
     const rs = sm.map(x => ((x.notes||{})[s.id]||{}).rating).filter(Boolean), ra = rs.length ? Math.round(rs.reduce((a, b) => a + b, 0) / rs.length) : 0;
     const pl = piecesOf(s.id).filter(p => p.status !== 'done'), n = last && last.notes ? last.notes[s.id] || {} : {}, f = lines(n.focus)[0] || lines(n.homework)[0];
     return `<button class="sc" data-act="openStudent" data-id="${esc(s.id)}" style="--c:${sColor(s)}"><span class="sct">${avb(s)}<span class="tx"><b>${esc(s.name)}</b><span>${ic(instIcon(s.instrument || (S.groups[s.groupId]||{}).instrument))}${esc(s.instrument || (S.groups[s.groupId]||{}).instrument || '')}</span></span><span class="ago">${last ? daysAgo(last.date) : 'mới'}</span></span>
-    <span class="scm"><span><b>${cm}/${sm.length}</b>buổi</span><span><b>${pl.length}</b>bài đang tập</span><span><b class="rt">${[1,2,3,4,5].map(r => `<i class="${r <= ra ? 'on' : ''}"></i>`).join('')}</b>đánh giá</span></span>
+    <span class="scm"><span><b>${cm}/${sm.length}</b>buổi</span><span><b>${pl.length}</b>bài đang tập</span><span><b class="rt">${[1,2,3,4,5].map(r => `<i class="${r <= ra ? 'on' : ''}">${RSTAR}</i>`).join('')}</b>${ra ? RL[ra] : 'đánh giá'}</span></span>
     ${pl[0] ? `<span class="scp">${ic('note')}<span class="ln1">${esc(pl[0].title)}</span></span>` : ''}
     ${f ? `<span class="scf">${ic('target')}<span class="ln1">${esc(f)}</span></span>` : ''}</button>`; }).join('')}</div>` : `<div class="list">${empty('Chưa có học trò', 'Bấm “Học trò mới” để bắt đầu.')}</div>`}
   ${imp.length ? `${st('Bài quan trọng', 'star', '#D39526')}<div class="list">${imp.map(p => { const s = S.students[p.studentId], pts = lines(p.points); return `<button class="it" data-act="editPiece" data-id="${esc(p.id)}">${tile(CATI[p.category] || 'note', STC[p.status] || STC.learning)}<span class="tx"><b>${esc(p.title)}</b><span class="ln1">${esc(s.name)}${pts[0] ? ' · ' + esc(pts[0]) : ''}</span></span>${chev()}</button>`; }).join('')}</div>` : ''}`;
@@ -899,7 +970,7 @@ function viewStudent(id) {
   const tabs = `<div class="seg s4">${[['pieces','Bài học','note'],['journal','Buổi học','calendar'],['notes','Ghi chú','notepen'],['book','Sổ tay','notebook']].map(([k, l, i]) => `<button class="${seg === k ? 'on' : ''}" data-act="seg" data-v="${k}">${ic(i)}${l}</button>`).join('')}</div>`;
   let body = '';
   if (seg === 'pieces') body = `${st('Đang học', 'note', 'var(--mut)', `<button data-act="newPiece" data-s="${esc(id)}">+ Thêm bài</button>`)}<div class="list">${learning.map(prow).join('') || empty('Chưa có bài đang học', 'Bấm “+ Thêm bài” để lưu bài mới.')}</div>${done.length ? `${st('Đã hoàn thành', 'seal', 'var(--mut)')}<div class="list">${done.map(prow).join('')}</div>` : ''}`;
-  else if (seg === 'journal') body = `${st('Các buổi học', 'calendar', 'var(--mut)', `<button data-act="newSession" data-g="${esc(s.groupId)}">+ Ghi buổi</button>`)}<div class="list">${jr.map(x => { const n = (x.notes || {})[id] || {}, a = attOf(x, id), A2 = ATT[a], f = lines(n.focus), h = lines(n.homework); return `<div class="jr"><div class="h"><b>${esc(wd(x.date))}, ${dmy(x.date)}</b><span style="display:flex;gap:6px"><button class="chip" data-act="editSession" data-id="${esc(x.id)}">${ic('pen')}Sửa</button>${came(a) ? `<button class="chip on" data-act="lsheet" data-s="${esc(x.id)}" data-st="${esc(id)}">${icf('sheet')}Phiếu</button>` : ''}</span></div><div class="pills">${pillS(A2[0], A2[1], A2[2])}${x.kind === 'makeup' ? pillS('Học bù', '#7A5C99', 'redo') : ''}${n.rating ? `<span class="star" style="font-size:13px">${'♪'.repeat(n.rating)}</span>` : ''}${(n.tags||[]).map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>${n.learned ? `<p>${esc(n.learned)}</p>` : ''}${h.map(t => `<span class="fz hw"><i>Bài tập</i>${esc(t)}</span>`).join('')}${f.map(t => `<span class="fz"><i>Chú tâm</i>${esc(t)}</span>`).join('')}${n.comment ? `<p class="mut" style="font-size:13.5px">${esc(n.comment)}</p>` : ''}</div>`; }).join('') || empty('Chưa có buổi học', 'Ghi buổi học để lưu nội dung từng buổi.')}</div>`;
+  else if (seg === 'journal') body = `${st('Các buổi học', 'calendar', 'var(--mut)', `<button data-act="newSession" data-g="${esc(s.groupId)}">+ Ghi buổi</button>`)}<div class="list">${jr.map(x => { const n = (x.notes || {})[id] || {}, a = attOf(x, id), A2 = ATT[a], f = lines(n.focus), h = lines(n.homework); return `<div class="jr"><div class="h"><b>${esc(wd(x.date))}, ${dmy(x.date)}</b><span style="display:flex;gap:6px"><button class="chip" data-act="editSession" data-id="${esc(x.id)}">${ic('pen')}Sửa</button>${came(a) ? `<button class="chip on" data-act="lsheet" data-s="${esc(x.id)}" data-st="${esc(id)}">${icf('sheet')}Phiếu</button>` : ''}</span></div><div class="pills">${pillS(A2[0], A2[1], A2[2])}${x.kind === 'makeup' ? pillS('Học bù', '#7A5C99', 'redo') : ''}${n.rating ? `<span class="star" style="font-size:13px">${'★'.repeat(n.rating)}</span>` : ''}${(n.tags||[]).map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>${n.learned ? `<p>${esc(n.learned)}</p>` : ''}${h.map(t => `<span class="fz hw"><i>Bài tập</i>${esc(t)}</span>`).join('')}${f.map(t => `<span class="fz"><i>Chú tâm</i>${esc(t)}</span>`).join('')}${n.comment ? `<p class="mut" style="font-size:13.5px">${esc(n.comment)}</p>` : ''}</div>`; }).join('') || empty('Chưa có buổi học', 'Ghi buổi học để lưu nội dung từng buổi.')}</div>`;
   else if (seg === 'notes') { const ns = qnotesOf(id).filter(n => qnf === 'all' || n.type === qnf); body = `<div class="fchips">${[['all', 'Tất cả', 'notepen', '#1F3A5F'], ...Object.entries(QN).map(([k, v]) => [k, v[0], v[1], v[2]])].map(([k, l, i, c]) => `<button class="fchip ${qnf === k ? 'on' : ''}" style="--c:${c}" data-act="qnf" data-v="${k}">${icf(i)}${l}</button>`).join('')}</div>${st('Ghi chú về ' + s.name, 'notepen', '#7A5C99', `<button data-act="newQNote" data-s="${esc(id)}">+ Ghi chú</button>`)}<div class="list">${ns.map(n => { const t2 = QN[n.type] || QN.idea; return `<button class="it" data-act="editQNote" data-id="${esc(n.id)}" style="align-items:flex-start">${tile(t2[1], t2[2])}<span class="tx"><b style="font-weight:500;white-space:pre-line">${esc(n.text)}</b><span>${esc(t2[0])} · ${dmy(n.date)}</span></span>${n.pinned ? `<span class="star">${STAR}</span>` : ''}</button>`; }).join('') || empty('Chưa có ghi chú', 'Ghi nhanh về kỹ thuật, thái độ, phụ huynh, ý tưởng dạy…')}</div>`; }
   else body = `${st('Sổ tay riêng của thầy', 'notebook', 'var(--mut)', `<button data-act="editBook" data-id="${esc(id)}">Sửa</button>`)}<div class="list">${[['goals','Mục tiêu dài hạn','target','#1F3A5F'],['strengths','Điểm mạnh','bolt','#2B8577'],['fixes','Thói quen cần sửa','warning','#E8735A'],['note','Ghi chú khác','notepen','#7A5C99']].map(([k, l, i, c]) => `<button class="it" data-act="editBook" data-id="${esc(id)}" style="align-items:flex-start">${tile(i, c)}<span class="tx"><span style="margin:0 0 2px;font-weight:600">${l}</span><b style="font-weight:500;white-space:pre-line" class="${s[k] ? '' : 'mut'}">${esc(s[k] || 'Chưa ghi')}</b></span></button>`).join('')}</div><p class="hint">Sổ tay chỉ thầy xem — không in lên phiếu gửi học trò.</p>`;
   return `${backBar('Quay lại', `<button class="ed" data-act="editStudent" data-id="${esc(id)}">Sửa</button>`)}
@@ -1077,7 +1148,7 @@ function lessonSheetHTML(sessId, sid) {
   if (L.length || pcs.length) secs.push(['HÔM NAY HỌC GÌ', '#E8735A', '#FCECE7', `${L.map(t => `<p>${esc(t)}</p>`).join('')}${pcs.length ? `<div class="ls-tags">${pcs.map(p => `<span>${esc(p.title)}${p.tempo ? ' · tempo ' + esc(p.tempo) : ''}</span>`).join('')}</div>` : ''}`]);
   if (H.length) secs.push(['BÀI TẬP VỀ NHÀ', '#D39526', '#FDF4DE', H.map(t => `<div class="ls-row"><span class="ls-ck"></span><span>${esc(t)}</span></div>`).join('')]);
   if (F.length) secs.push(['ĐIỂM CẦN CHÚ TÂM', '#2E8B7E', '#E5F2EF', F.map((t, i) => `<div class="ls-row"><span class="ls-no">${i + 1}</span><span>${esc(t)}</span></div>`).join('')]);
-  if (C || n.rating || TG2.length) secs.push(['NHẬN XÉT CỦA THẦY', '#1F3A5F', '#EEF3F9', `${TG2.length ? `<div class="ls-tags" style="margin:0 0 10px">${TG2.map(t => `<span style="border-color:#C9D5E6;color:#1F3A5F">${esc(t)}</span>`).join('')}</div>` : ''}${C ? `<p>${esc(C)}</p>` : ''}${n.rating ? `<div class="ls-rate">${[1,2,3,4,5].map(i => `<span class="${i <= n.rating ? '' : 'off'}">${NOTE}</span>`).join('')}<em>Mức độ hoàn thành ${n.rating}/5</em></div>` : ''}`]);
+  if (C || n.rating || TG2.length) secs.push(['NHẬN XÉT CỦA THẦY', '#1F3A5F', '#EEF3F9', `${TG2.length ? `<div class="ls-tags" style="margin:0 0 10px">${TG2.map(t => `<span style="border-color:#C9D5E6;color:#1F3A5F">${esc(t)}</span>`).join('')}</div>` : ''}${C ? `<p>${esc(C)}</p>` : ''}${n.rating ? `<div class="ls-rate">${[1,2,3,4,5].map(i => `<span class="${i <= n.rating ? '' : 'off'}">${RSTAR}</span>`).join('')}<em>${RL[n.rating]} · ${n.rating}/5</em></div>` : ''}`]);
   return `<div class="ls"><div class="ls-top">${STAFF}<div class="ls-k">PHIẾU BÀI HỌC${s.kind === 'makeup' ? ' · HỌC BÙ' : ''}</div><div class="ls-n">${esc(stu.name)}</div><div class="ls-s">${esc(wd(s.date))}, ${dmy(s.date)} · ${dur(s.minutes)}</div><div class="ls-st">${esc(set.teacherName)} · ${esc(set.studioName)}</div></div>
   ${secs.map(([t, c, bg, body], i) => `<div class="ls-sec"><div class="ls-h"><i style="background:${c}">${pad(i + 1)}</i>${t}</div><div class="ls-b" style="background:${bg};border-color:${c}">${body}</div></div>`).join('') || '<div class="ls-sec"><div class="ls-b" style="border-color:#E7E1D6">Chưa có nội dung cho buổi này.</div></div>'}
   <div class="ls-f"><span>${esc(set.teacherName)} • ${esc(set.tagline)}</span><span>Luyện tập đều mỗi ngày nhé!</span></div></div>`;
@@ -1089,7 +1160,7 @@ function sheetText(sessId, sid) {
   if (lines(n.learned).length || pcs.length) { L.push('', 'HÔM NAY HỌC GÌ'); lines(n.learned).forEach(t => L.push('• ' + t)); if (pcs.length) L.push('Bài: ' + pcs.map(p => p.title + (p.tempo ? ` (tempo ${p.tempo})` : '')).join(', ')); }
   if (lines(n.homework).length) { L.push('', 'BÀI TẬP VỀ NHÀ'); lines(n.homework).forEach(t => L.push('☐ ' + t)); }
   if (lines(n.focus).length) { L.push('', 'ĐIỂM CẦN CHÚ TÂM'); lines(n.focus).forEach((t, i) => L.push(`${i + 1}. ${t}`)); }
-  if ((n.comment||'').trim() || n.rating || (n.tags||[]).length) { L.push('', 'NHẬN XÉT CỦA THẦY'); if ((n.tags||[]).length) L.push(n.tags.join(' · ')); if (n.comment) L.push(n.comment.trim()); if (n.rating) L.push('Mức độ hoàn thành: ' + n.rating + '/5'); }
+  if ((n.comment||'').trim() || n.rating || (n.tags||[]).length) { L.push('', 'NHẬN XÉT CỦA THẦY'); if ((n.tags||[]).length) L.push(n.tags.join(' · ')); if (n.comment) L.push(n.comment.trim()); if (n.rating) L.push('Đánh giá: ' + '★'.repeat(n.rating) + '☆'.repeat(5 - n.rating) + ' ' + RL[n.rating]); }
   L.push('', '— ' + S.settings.teacherName);
   return L.join('\n');
 }
@@ -1198,7 +1269,7 @@ function sheetSession() {
     ${fTa('Bài tập về nhà', base + '.homework', n.homework, 'VD: Tập đoạn 2, 15 phút mỗi ngày')}${sug(base + '.homework', 'Gợi ý bài tập', insChips(base + '.homework', HWQ))}
     ${fTa('Cần chú tâm', base + '.focus', n.focus, 'Mỗi điểm một dòng')}${techT.length ? sug(base + '.focus', 'Chèn kỹ thuật', insChips(base + '.focus', techT)) : ''}
     ${fTa('Nhận xét', base + '.comment', n.comment, 'Con học thế nào?')}${sug(base + '.tags', 'Nhận xét nhanh' + (tg.length ? ' · ' + tg.length : ''), CTAGS.map(([t]) => `<button class="chip ${tg.includes(t) ? 'on' : ''}" data-act="ctag" data-s="${esc(s.id)}" data-v="${esc(t)}">${esc(t)}</button>`).join(''))}
-    <div class="r"><span>Đánh giá</span><div class="rate">${[1,2,3,4,5].map(r => `<button class="${r <= (n.rating||0) ? 'on' : ''}" data-act="rate" data-s="${esc(s.id)}" data-v="${r}" aria-label="${r} nốt">${NOTE}</button>`).join('')}</div></div>
+    <div class="rate2" style="--rc:${RC[n.rating||0] || 'var(--mut)'}"><div class="r2h"><span>Đánh giá buổi học</span><em>${n.rating ? RE[n.rating] + ' ' + RL[n.rating] : 'Chạm để chấm'}</em></div><div class="r2s">${[1,2,3,4,5].map(r => `<button class="${r <= (n.rating||0) ? 'on' : ''}" data-act="rate" data-s="${esc(s.id)}" data-v="${r}" aria-label="${RL[r]}">${RSTAR}<small>${RL[r]}</small></button>`).join('')}</div></div>
     <button class="more ${op ? 'op' : ''}" data-act="more" data-s="${esc(s.id)}">${ic('right')}Thêm bài mới</button>
     ${op ? `<div class="box"><div class="addp" style="margin-top:0"><input data-m="np.${s.id}" value="${esc((M.np||{})[s.id] || '')}" placeholder="Tên bài mới…"><button class="chip" data-act="addPiece" data-s="${esc(s.id)}">Thêm</button></div></div>` : ''}</div>`; }).join('')}` : ''}
   ${gl('Ghi chú riêng')}<div class="fm">${fTa('Chỉ thầy xem, không in lên phiếu', 'privateNote', M.privateNote, M.skind === 'cancel' ? 'Lý do nghỉ, hẹn ngày bù…' : '')}</div>` : ''}
@@ -1217,6 +1288,7 @@ function sheetGroup() {
 function sheetStudent() {
   const gs = groups();
   return `${gl('Học trò', 'student', '#E8735A')}<div class="fm">${fIn('Tên', 'name', M.name, 'placeholder="Tên học trò"')}${fIn('Nhạc cụ', 'instrument', M.instrument, 'list="insts2" placeholder="Piano, Guitar…"')}<datalist id="insts2">${['Piano','Guitar','Ukulele','Organ','Thanh nhạc','Trống','Violin'].map(x => `<option value="${x}">`).join('')}</datalist>${fIn('Năm sinh', 'birthYear', M.birthYear, 'type="number" inputmode="numeric" placeholder="Không bắt buộc"')}</div>
+  ${gl('Hình đại diện')}<div class="avpick">${[['', 'Chữ cái'], ...Object.entries(AVA).map(([k, v]) => [k, v[0]])].map(([k, l]) => `<button class="${(M.ava || '') === k ? 'on' : ''}" data-act="pickAva" data-v="${k}"><span class="av${k ? ' pic' : ''}" style="${k ? '' : 'background:#E8735A'}">${k ? avaSvg(k, ['#E8735A','#2E8B7E','#E9AE48','#7A5C99','#3B82C4','#C2477A'][Object.keys(AVA).indexOf(k)]) : esc(initial(M.name) === '?' ? 'A' : initial(M.name))}</span><small>${l}</small></button>`).join('')}</div>
   ${M.id ? '' : `${gl('Học phí', 'coins', '#1F3A5F')}<div class="wrap"><button class="chip ${M.groupId === '' ? 'on' : ''}" data-act="pickSG" data-id="">Học riêng (1-1)</button>${gs.map(g => `<button class="chip ${M.groupId === g.id ? 'on' : ''}" data-act="pickSG" data-id="${esc(g.id)}">Học chung lớp ${esc(g.name)}</button>`).join('')}</div>
   ${M.groupId === '' ? `<div class="fm" style="margin-top:10px">${fIn('Học phí/giờ', 'rate', M.rate, 'type="number" inputmode="numeric" data-num="1"')}</div><p class="hint">Học phí tính theo giờ. VD 300.000đ/giờ → buổi 1h30p = 450.000đ.</p>` : `<p class="hint">Học phí tính chung theo lớp ${esc((S.groups[M.groupId]||{}).name || '')}.</p>`}`}
   ${M.id ? '<button class="btn del" data-act="delStudent">Xoá học trò</button>' : ''}`;
@@ -1299,7 +1371,7 @@ function saveSheet() {
     let gid = m.groupId;
     if (!m.id && !gid) { gid = uid(); put('groups', gid, {name:tx(m.name) + (tx(m.instrument) ? ' ' + tx(m.instrument) : ''), instrument:tx(m.instrument), rate:Number(m.rate)||0, accent:Math.floor(Math.random() * 5), parentName:'', parentPhone:'', note:'', active:true, createdAt:now}); }
     const base = m.id ? S.students[m.id] : {};
-    put('students', m.id || uid(), {...base, groupId:gid, name:tx(m.name), instrument:tx(m.instrument), birthYear:Number(m.birthYear)||0, order:m.order ?? studentsOf(gid).length, createdAt:m.createdAt || now});
+    put('students', m.id || uid(), {...base, groupId:gid, name:tx(m.name), instrument:tx(m.instrument), ava:m.ava || '', birthYear:Number(m.birthYear)||0, order:m.order ?? studentsOf(gid).length, createdAt:m.createdAt || now});
   } else if (m.kind === 'book') {
     const s = S.students[m.id]; if (!s) return closeSheet();
     put('students', m.id, {...s, goals:tx(m.goals), strengths:tx(m.strengths), fixes:tx(m.fixes), note:tx(m.note)});
@@ -1398,6 +1470,7 @@ const A = {
   editGroup: d => { const g = S.groups[d.id]; if (g) openSheet({kind:'group', head:'Sửa lớp', ...g, accent:g.accent || 0}); },
   newStudent: d => openSheet({kind:'student', head:'Thêm học trò', id:null, groupId:d.g || '', name:'', instrument:d.g ? (S.groups[d.g]||{}).instrument || '' : '', birthYear:'', rate:S.settings.defaultRate || 300000}),
   editStudent: d => { const s = S.students[d.id]; if (s) openSheet({kind:'student', head:'Sửa học trò', ...s, birthYear:s.birthYear || ''}); },
+  pickAva: d => { M.ava = d.v; renderSheet(); },
   pickSG: d => { M.groupId = d.id; if (d.id && !M.instrument) M.instrument = (S.groups[d.id]||{}).instrument || ''; renderSheet(); },
   editBook: d => { const s = S.students[d.id]; if (s) openSheet({kind:'book', head:'Sổ tay', id:s.id, name:s.name, goals:s.goals||'', strengths:s.strengths||'', fixes:s.fixes||'', note:s.note||''}); },
   newQNote: d => openSheet({kind:'qnote', head:'Ghi chú nhanh', id:null, studentId:d.s || (V.student || ''), fixedStudent:!!(d.s || V.student), type:qnf !== 'all' ? qnf : 'tech', text:'', date:todayStr(), pinned:false}),
